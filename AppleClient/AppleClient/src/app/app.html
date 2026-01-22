@@ -1,0 +1,38 @@
+
+
+
+
+<!-- שם החנות -->
+<header class="site-header">
+    <h1>{{ title() }}</h1>
+</header>
+
+<!-- תפריט ניווט -->
+<nav class="main-nav">
+    <a href="/">Home</a>
+
+    <li  class="nav-item">
+        <a href="/products" class="nav-link">
+            Products
+            <i class="fas fa-chevron-down"></i>
+        </a>
+        <div class="dropdown-menu">
+            <div class="dropdown-item" (click)="filter('Mac')">Mac</div>
+            <div class="dropdown-item" (click)="filter('iPad')">iPad</div>
+            <div class="dropdown-item" (click)="filter('iPhone')">iPhone</div>
+        </div>
+    </li>
+
+    <a href="/BasketPage">🛒</a>
+</nav>
+
+
+<!-- תוכן דינמי -->
+<main class="content">
+    <router-outlet></router-outlet>
+</main>
+
+<!-- פוטר -->
+<footer class="footer">
+    יצירת קשר: 0548423996 | כתובת: ירושלים
+</footer>

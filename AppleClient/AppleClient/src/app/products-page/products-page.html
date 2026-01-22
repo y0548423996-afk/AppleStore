@@ -1,0 +1,72 @@
+<div class="products-container">
+  <!-- Loading State -->
+  <div *ngIf="isLoading" class="loading-state">
+    <p>טוען מוצרים...</p>
+  </div>
+
+
+  <div class="sort-button-container" (click)="sort()">
+    <button class="sort-button">
+      <span class="sort-icon">⇅</span>
+      <span class="sort-text">מיין מוצרים</span>
+    </button>
+  </div>
+
+  <!-- Price Filter -->
+  <div class="price-filter-container">
+    <h3>סינון לפי מחיר</h3>
+    <div class="price-inputs">
+      <div class="price-input-group">
+        <label for="maxPrice">max :</label>
+        <input type="number" id="maxPrice" #maxPrice placeholder="10000" min="0" />
+        <button class="filter-price-btn" (click)="filterByPrice(maxPrice.value)">
+          סנן
+        </button>
+      </div>
+
+
+
+
+
+      <!-- Products List -->
+      <div *ngIf="!isLoading" class="products-list">
+        <ng-container *ngFor="let product of filteredProducts; let i = index; trackBy: trackByIndex">
+          <!-- שינוי מ-Products ל-filteredProducts כדי להציג רק את המוצרים המסוננים -->
+
+
+          <!-- Product Card -->
+          <div class="product-card">
+            <div class="side-label">{{ product.model }}</div>
+            <div class="product-image">
+              <img [src]="product.imageUrl" [alt]="product.model" (click)="ShowDetails(product)">
+            </div>
+
+
+            <div class="product-details">
+              <!-- <h2 class="product-model">{{ product.model }}</h2> -->
+              <p class="product-category">{{ product.categoryName }}</p>
+
+              <button class="Add-basket" (click)="AddBasket(product)">🛒</button>
+              <div class="product-price">
+                <span class="price-amount">₪{{ product.price }}</span>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Divider Image -->
+          <div *ngIf="shouldShowDivider(i)" class="model-divider">
+            <img [src]="getDividerImage(i)" alt="מחיצה בין מוצרים" class="divider-image">
+          </div>
+
+
+        </ng-container>
+      </div>
+
+
+      <!-- Empty State -->
+      <div *ngIf="!isLoading && filteredProducts.length === 0" class="empty-state">
+        <!-- שינוי לבדיקת filteredProducts כדי להציג הודעה כשאין מוצרים מסוננים -->
+        <p>לא נמצאו מוצרים</p>
+      </div>
+    </div>

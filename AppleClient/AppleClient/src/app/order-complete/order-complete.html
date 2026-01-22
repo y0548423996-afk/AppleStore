@@ -1,0 +1,33 @@
+<!-- success-page.component.html -->
+<div class="success-container" dir="rtl" role="status" aria-live="polite">
+  <div class="success-card" aria-labelledby="success-title">
+    <div class="success-icon" aria-hidden="true">
+      <!-- SVG checkmark לחדות וסקיילביליות -->
+      <svg width="72" height="72" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="12" cy="12" r="11" stroke="rgba(255,255,255,0.12)" stroke-width="1.6"/>
+        <path d="M7 12.5L10.2 15.7L17 8.9" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+
+    <h1 id="success-title" class="success-title">הרכישה בוצעה בהצלחה!</h1>
+
+
+    <div class="success-message">
+      תודה רבה — ההזמנה התקבלה בהצלחה. פרטי ההזמנה נשלחו למייל/SMS שלך.  
+      אנא המתיני מעט עד שנאשר את פרטי המשלוח ונתחיל בהכנה.
+    </div>
+
+
+    <div class="actions-row">
+      <button class="home-button" (click)="goToHome()" aria-label="חזרה לדף הבית">חזרה לדף הבית</button>
+      <a class="orders-button" href="/orders" role="button" aria-label="לכתובת ההזמנות שלי">לצפיה בהזמנות</a>
+    </div>
+
+
+    <p class="small-note">ניתן לסגור את החלון או לחזור לדף הבית בכל עת — נחזור אלייך עם פרטי המשלוח.</p>
+  </div>
+</div>
+
+
+

@@ -1,0 +1,103 @@
+<!-- דיב כניסה  -->
+<div *ngIf="!selectedOption" class="choose-box">
+  <button (click)="choose('login')">התחברות</button>
+  <button (click)="choose('register')">הרשמה</button>
+</div>
+
+
+<!-- הרשמה -->
+<div *ngIf="selectedOption === 'register'">
+  <div class="form-container">
+    <h2 class="form-title">טופס פרטים אישיים</h2>
+
+    <form [formGroup]="personalForm" (ngSubmit)="onSubmit()">
+
+      <!-- שדה שם מלא -->
+      <div class="form-group">
+        <label for="fullName">שם מלא <span class="required">*</span></label>
+        <input type="text" id="fullName" formControlName="fullName" class="form-control"
+          [class.is-invalid]="submitted && f['fullName'].errors" placeholder="הזן שם מלא">
+
+        <div class="error-message" *ngIf="submitted && f['fullName'].errors">
+          <small *ngIf="f['fullName'].errors['required']">שם מלא הינו שדה חובה</small>
+          <small *ngIf="f['fullName'].errors['minlength']">שם מלא חייב להכיל לפחות 2 תווים</small>
+        </div>
+      </div>
+
+      <!-- שדה טלפון -->
+      <div class="form-group">
+        <label for="phone">טלפון <span class="required">*</span></label>
+        <input type="tel" id="phone" formControlName="phone" class="form-control"
+          [class.is-invalid]="submitted && f['phone'].errors" placeholder="05XXXXXXXX">
+
+        <div class="error-message" *ngIf="submitted && f['phone'].errors">
+          <small *ngIf="f['phone'].errors['required']">טלפון הינו שדה חובה</small>
+          <small *ngIf="f['phone'].errors['pattern']">מספר טלפון לא תקין (9-10 ספרות)</small>
+        </div>
+      </div>
+
+      <!-- שדה אימייל -->
+      <div class="form-group">
+        <label for="email">כתובת אימייל <span class="required">*</span></label>
+        <input type="email" id="email" formControlName="email" class="form-control"
+          [class.is-invalid]="submitted && f['email'].errors" placeholder="example@email.com">
+
+        <div class="error-message" *ngIf="submitted && f['email'].errors">
+          <small *ngIf="f['email'].errors['required']">אימייל הינו שדה חובה</small>
+          <small *ngIf="f['email'].errors['email']">כתובת אימייל לא תקינה</small>
+        </div>
+      </div>
+
+      <!-- שדה תאריך לידה -->
+      <div class="form-group">
+        <label for="birthDate">תאריך לידה <span class="required">*</span></label>
+        <input type="date" id="birthDate" formControlName="birthDate" class="form-control"
+          [class.is-invalid]="submitted && f['birthDate'].errors">
+
+        <div class="error-message" *ngIf="submitted && f['birthDate'].errors">
+          <small *ngIf="f['birthDate'].errors['required']">תאריך לידה הינו שדה חובה</small>
+          <small *ngIf="f['birthDate'].errors['underage']">חייבים להיות בני 18 ומעלה</small>
+        </div>
+      </div>
+
+      <!-- כפתור אישור -->
+      <button type="submit" class="btn-submit" (click)="SaveCustomer()">
+        אישור ושליחה
+      </button>
+
+      <button type="button" (click)="choose(null)" class="btn-back">חזרה</button>
+    </form>
+  </div>
+</div>
+
+
+<!-- התחברות -->
+<div *ngIf="selectedOption === 'login'">
+  <div class="form-container">
+    <h2 class="form-title">התחברות</h2>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+
+      <!-- שדה אימייל -->
+      <div class="form-group">
+        <label for="loginEmail">כתובת אימייל</label>
+        <input type="email" id="loginEmail" formControlName="email" class="form-control"
+          placeholder="example@email.com">
+      </div>
+
+      <!-- שדה טלפון -->
+      <div class="form-group">
+        <label for="loginPhone">טלפון</label>
+        <input type="tel" id="loginPhone" formControlName="phone" class="form-control" placeholder="05XXXXXXXX">
+      </div>
+
+      <!-- כפתור התחברות -->
+      <button type="submit" class="btn-submit" (click)="CheckCustomer()">
+        אישור ושליחה
+      </button>
+
+      <button type="button" (click)="choose(null)" class="btn-back">חזרה</button>
+
+    </form>
+  </div>
+</div>

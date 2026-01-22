@@ -1,0 +1,156 @@
+<!-- <p>home-page works!</p> -->
+<!-- <img src="assets/images/רקע מטורף (5).jpg" alt="Banner Image" class="banner-image"> -->
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>דף בית - חנות Apple</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f7;
+      color: #1d1d1f;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #ffffff 0%, #e8e8ea 100%);
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .hero button {
+      padding: 12px 28px;
+      border: none;
+      border-radius: 50px;
+      background: #0071e3;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .hero button:hover {
+      background: #005bb5;
+    }
+
+    /* Featured */
+    .featured {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .featured h2 {
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      padding: 0 20px;
+    }
+    .product-card {
+      background: white;
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.07);
+      transition: 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+    .product-card img {
+      width: 100%;
+      border-radius: 12px;
+    }
+    .product-card h3 {
+      margin: 16px 0 6px;
+      font-size: 1.3rem;
+    }
+    .product-card p {
+      margin: 0;
+      color: #555;
+    }
+
+    /* About */
+    .about {
+      padding: 70px 20px;
+      background: #ffffff;
+      text-align: center;
+    }
+    .about h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    .about p {
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+      font-size: 1.1rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #1d1d1f;
+      color: #d2d2d7;
+      padding: 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>ברוכים הבאים לחנות Apple</h1>
+    <p>חדשנות, איכות ועיצוב – כל מה שאוהבים במקום אחד.</p>
+    <!-- <button>למוצרים</button> -->
+  </section>
+
+  <!-- Featured Products -->
+  <section class="featured">
+    <h2>מוצרים מובילים</h2>
+    <div class="products-grid">
+      <div class="product-card">
+        <!-- <img src="https://via.placeholder.com/260x180" alt="iPhone" /> -->
+        <h3>iPhone 15 Pro</h3>
+        <p>הביצועים הכי מתקדמים שיש.</p>
+      </div>
+
+      <div class="product-card">
+        <!-- <img src="https://via.placeholder.com/260x180" alt="MacBook" /> -->
+        <h3>MacBook Air M3</h3>
+        <p>קל. חזק. יעיל מתמיד.</p>
+      </div>
+
+      <div class="product-card">
+        <!-- <img src="https://via.placeholder.com/260x180" alt="Watch" /> -->
+        <h3>Apple Watch</h3>
+        <p>בריאות, מדדים וחיבור מושלם.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section class="about">
+    <h2>מי אנחנו?</h2>
+    <p>
+      אנו מציעים את כל מוצרי Apple באיכות הגבוהה ביותר ובעמידה בסטנדרטים מחמירים.
+      אצלנו תמצאי שירות מקצועי, אחריות מלאה ומוצרים מקוריים בלבד.
+    </p>
+  </section>
+
+ 
+</body>
+</html>
+

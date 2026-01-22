@@ -1,0 +1,60 @@
+<div class="product-details-container" *ngIf="product">
+  <div class="product-header">
+    <button class="back-button" (click)="goBack()">← חזרה למוצרים</button>
+    <h1>פרטי המוצר</h1>
+  </div>
+
+
+  <div class="product-content">
+    <div class="product-image">
+ <img [src]="getImageUrl()" [alt]="product.model" />
+    </div>
+
+    <div class="product-info">
+      <h2>{{ product.model }}</h2>
+<p class="category">קטגוריה: {{ product.categoryName }}</p>
+
+      <p class="price">מחיר: {{ product.price | currency:'ILS':'symbol':'1.0-0' }}</p>
+      <p class="description">{{ product.description }}</p>
+
+
+      <div class="colors-container">
+        <h3 class="colors-title">בחר צבע:</h3>
+        <div class="colors-list">
+          <!-- לולאה שעוברת על כל צבע זמין במוצר -->
+          <div
+            class="color-item"
+            *ngFor="let colorObj of product.availableColors"
+            (click)="selectColor(colorObj)"
+            [class.selected]="isColorSelected(colorObj)">
+           
+            <!-- עיגול צבעוני עם מצב נבחר -->
+            <div
+              class="color-circle"
+              [ngClass]="getColorClass(colorObj)">
+              <!-- אייקון V אם הצבע נבחר -->
+              <span class="checkmark" *ngIf="isColorSelected(colorObj)">✓</span>
+            </div>
+           
+            <!-- הצגת שם הצבע -->
+            <span class="color-name">{{getColorName(colorObj)}}</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="add-to-basket-btn" (click)="addToBasket(product)">
+          הוסף לסל 🛒
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="error-message" *ngIf="!product">
+  <p>לא נמצא מוצר להצגה</p>
+  <button (click)="goBack()">חזרה למוצרים</button>
+</div>

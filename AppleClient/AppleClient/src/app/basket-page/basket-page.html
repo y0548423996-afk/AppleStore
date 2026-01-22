@@ -1,0 +1,83 @@
+<div class="basket-container">
+  <h1 class="basket-title">🛒 סל הקניות שלי</h1>
+
+
+  <!-- Empty State -->
+  <div *ngIf="Basket.length === 0" class="empty-basket">
+    <p>הסל ריק</p>
+    <p class="empty-subtitle">הוסף מוצרים מעמוד המוצרים</p>
+  </div>
+
+
+
+
+  <!-- Basket Items -->
+  <div *ngIf="Basket.length > 0" class="basket-content">
+
+
+    <!-- Products List -->
+    <div class="basket-items">
+      <div *ngFor="let product of Basket; let i = index" class="basket-item">
+
+
+        <div class="item-image">
+          <img [src]="product.imageUrl" [alt]="product.model">
+        </div>
+
+
+        <div class="item-details">
+          <h3 class="item-model">{{ product.model }}</h3>
+<p class="item-category">{{ product.categoryName }}</p>          <p class="item-color" *ngIf="product.colorName">
+            צבע:
+            <span class="color-circle-small" [ngClass]="'color-' + product.colorName.toLowerCase()">
+            </span>
+            {{ product.colorName }}
+          </p>
+          <p class="item-color" *ngIf="!product.colorName" style="color: #adb5bd; font-style: italic;">
+            ללא צבע נבחר
+          </p>
+
+
+        </div>
+
+
+        <div class="item-price">
+          <span class="price-amount">₪{{ product.price }}</span>
+        </div>
+
+
+        <button class="remove-btn" (click)="RemoveProduct(i)" title="הסר מהסל">
+          🗑️
+        </button>
+      </div>
+    </div>
+
+
+
+
+    <!-- Summary Section -->
+    <div class="basket-summary">
+      <div class="summary-row">
+        <span class="summary-label">מספר פריטים:</span>
+        <span class="summary-value">{{ Basket.length }}</span>
+      </div>
+
+
+      <div class="summary-row total">
+        <span class="summary-label">סה"כ לתשלום:</span>
+        <span class="summary-value">₪{{ GetTotalPrice() }}</span>
+      </div>
+
+
+      <div class="summary-actions">
+        <button class="checkout-btn" (click)="ForPayment()">המשך לתשלום</button>
+        <button class="clear-btn" (click)="ClearBasket()">רוקן סל</button>
+      </div>
+    </div>
+
+
+
+
+  </div>
+</div>
+
