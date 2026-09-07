@@ -32,3 +32,21 @@ C:\Users\דיתי שרגא\Documents\Angular\Project\AppleServer\IBll\obj\Debug\
 C:\Users\דיתי שרגא\Documents\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.pdb
 C:\Users\דיתי שרגא\Documents\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.genruntimeconfig.cache
 C:\Users\דיתי שרגא\Documents\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\ref\IBll.dll
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\bin\Debug\net8.0\IBll.deps.json
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\bin\Debug\net8.0\IBll.runtimeconfig.json
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\bin\Debug\net8.0\IBll.dll
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\bin\Debug\net8.0\IBll.pdb
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\bin\Debug\net8.0\DTO.dll
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\bin\Debug\net8.0\DTO.pdb
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.csproj.AssemblyReference.cache
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.AssemblyInfoInputs.cache
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.AssemblyInfo.cs
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.csproj.CoreCompileInputs.cache
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.sourcelink.json
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.csproj.Up2Date
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.dll
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\refint\IBll.dll
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.pdb
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\IBll.genruntimeconfig.cache
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IBll\obj\Debug\net8.0\ref\IBll.dll

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "APrloQ7xT6g=",
+  "dgSpecHash": "1ED0uNg9gIo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\דיתי שרגא\\Documents\\Angular\\Project\\AppleServer\\IDal\\IDal.csproj",
+  "projectFilePath": "C:\\Users\\דיתי שרגא\\Documents\\שנה ב\\Angular\\Project\\AppleServer\\IDal\\IDal.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\דיתי שרגא\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\דיתי שרגא\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",

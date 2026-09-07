@@ -32,3 +32,21 @@ C:\Users\דיתי שרגא\Documents\Angular\Project\AppleServer\IDal\obj\Debug\
 C:\Users\דיתי שרגא\Documents\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.pdb
 C:\Users\דיתי שרגא\Documents\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.genruntimeconfig.cache
 C:\Users\דיתי שרגא\Documents\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\ref\IDal.dll
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\bin\Debug\net8.0\IDal.deps.json
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\bin\Debug\net8.0\IDal.runtimeconfig.json
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\bin\Debug\net8.0\IDal.dll
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\bin\Debug\net8.0\IDal.pdb
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\bin\Debug\net8.0\DTO.dll
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\bin\Debug\net8.0\DTO.pdb
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.csproj.AssemblyReference.cache
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.AssemblyInfoInputs.cache
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.AssemblyInfo.cs
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.csproj.CoreCompileInputs.cache
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.sourcelink.json
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.csproj.Up2Date
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.dll
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\refint\IDal.dll
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.pdb
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\IDal.genruntimeconfig.cache
+C:\Users\דיתי שרגא\Documents\שנה ב\Angular\Project\AppleServer\IDal\obj\Debug\net8.0\ref\IDal.dll

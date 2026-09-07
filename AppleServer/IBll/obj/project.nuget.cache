@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "JL8rGrizV+c=",
+  "dgSpecHash": "tJRONK6ovkA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\דיתי שרגא\\Documents\\Angular\\Project\\AppleServer\\IBll\\IBll.csproj",
+  "projectFilePath": "C:\\Users\\דיתי שרגא\\Documents\\שנה ב\\Angular\\Project\\AppleServer\\IBll\\IBll.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\דיתי שרגא\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\דיתי שרגא\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",
